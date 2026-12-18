@@ -1,0 +1,46 @@
+project:
+  type: book
+
+book:
+  title: "Industrial Hygiene Data Analysis with R"
+  author: 
+    - name: Abas Shkembi, MS
+      orcid: 0000-0002-5398-861X
+      email: ashkembi@umich.edu
+      affiliation: 
+        - name: University of Michigan School of Public Health
+          city: Ann Arbor
+          state: MI
+          url: https://abasshkembi.github.io/
+    - name: Mirra Chinta, MPH
+      email: mirra.chinta@benchmark-risk.com
+      affiliation: 
+        - name: Benchmark Risk Group
+          city: Grand Rapids
+          state: MI
+    - name: Benjamin Roberts, MPH, PhD, CIH
+      email: benjamin.roberts@benchmark-risk.com
+      affiliation: 
+        - name: Benchmark Risk Group
+          city: Grand Rapids
+          state: MI
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  docx:
+    reference-doc: custom-reference.docx
+    number-sections: true
+    highlight-style: none
+
+editor: visual
+
